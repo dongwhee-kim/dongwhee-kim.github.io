@@ -429,6 +429,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-have-been-selected-for-the-isca-2026-student-travel-grants",
           title: 'I have been selected for the ISCA 2026 Student Travel Grants!',
           description: "",
+          section: "News",},{id: "news-our-work-dynamite-dynamic-measurement-scheduling-to-accelerate-fault-tolerant-quantum-programs-has-been-accepted-for-an-oral-presentation-at-the-aps-global-physics-summit-2027",
+          title: 'Our work, “DynaMite: Dynamic Measurement Scheduling to Accelerate Fault-Tolerant Quantum Programs,” has been...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
