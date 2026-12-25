@@ -16,6 +16,13 @@ h1 {
 
 ## **Conference & Journal Papers**
 
+### 2027
+
+- **DynaMite: Dynamic Measurement Scheduling to Accelerate Fault-Tolerant Quantum Programs**<br>
+  **Dongwhee Kim**, Suhas Vittal, and Poulami Das<br>
+  **APS** Global Physics Summit, Apr. 2027 (Oral)<br>
+
+<br>
 ### 2026
 
 - **DynaMite: Dynamic Measurement Scheduling To Accelerate Fault-Tolerant Quantum Programs**<br>
